@@ -1,0 +1,54 @@
+{
+    "summary":  {
+                    "found":  9,
+                    "missing":  0,
+                    "total":  9
+                },
+    "products":  [
+                     {
+                         "status":  " exists",
+                         "id":  "lavender",
+                         "image":  "lavender.jpg"
+                     },
+                     {
+                         "status":  " exists",
+                         "id":  "rosemary",
+                         "image":  "rosemary.jpg"
+                     },
+                     {
+                         "status":  " exists",
+                         "id":  "mint",
+                         "image":  "mint.jpg"
+                     },
+                     {
+                         "status":  " exists",
+                         "id":  "jasmine",
+                         "image":  "jasmine.jpg"
+                     },
+                     {
+                         "status":  " exists",
+                         "id":  "aloe-vera",
+                         "image":  "aloe-vera.jpg"
+                     },
+                     {
+                         "status":  " exists",
+                         "id":  "tulsi",
+                         "image":  "tulsi.jpg"
+                     },
+                     {
+                         "status":  " exists",
+                         "id":  "echinacea",
+                         "image":  "echinacea.jpg"
+                     },
+                     {
+                         "status":  " exists",
+                         "id":  "chamomile",
+                         "image":  "chamomile.jpg"
+                     },
+                     {
+                         "status":  " exists",
+                         "id":  "calendula",
+                         "image":  "calendula.jpg"
+                     }
+                 ]
+}
